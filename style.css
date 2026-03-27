@@ -1,0 +1,109 @@
+.box{
+    height: 400px;
+    width: 500px;
+    background-color: orangered;
+    border-radius: 4em;
+    corner-shape: notch;
+}
+.box2{
+    height: 400px;
+    width: 500px;
+    background-color: red;
+    border-radius: 4em;
+    corner-shape: bevel;
+}
+.box3{
+    height: 400px;
+    width: 500px;
+    background-color: blue;
+    border-radius: 50%;
+    corner-shape: bevel;
+}
+.box4{
+    height: 400px;
+    width: 700px;
+    background-color: brown;
+    border-radius: 4em;
+    corner-shape: bevel notch scoop squircle;
+}    
+.box5{
+    height: 400px;
+    width: 700px;
+    background-color: greenyellow;
+    border-radius: 1em 4em 4em 1em;
+    corner-shape: round bevel bevel round;
+}
+.box6{
+    height: 400px;
+    width: 500px;
+    background-color: rgb(141, 4, 15);
+    border-radius: 4em;
+    corner-shape: square;
+}
+.box7{
+    height: 400px;
+    width: 500px;
+    background-color: purple;
+    border-radius: 2em;
+    corner-shape: round;
+}
+.box8{
+    height: 400px;
+    width: 500px;
+    background-color: green;
+    border-radius: 50%;
+    corner-shape: scoop;
+}
+.box9{
+    height: 400px;
+    width: 500px;
+    background-color: green;
+    border-radius: 4em%;
+    corner-shape: superellipse(-1);
+}
+.card{
+    width: min(300px, 100%);
+    background-color: #a52c2c;
+    padding: 2em;
+    border-radius: 1em;
+    anchor-name:  --card;
+    transition: 200ms;
+;
+}
+
+.card:hover{
+    corner-top-right-shape: scoop;
+    border-top-right-radius: 3em;
+}
+.card::before{
+    scale: 0;
+    content: "";
+    position: absolute;
+    position-anchor: --card;
+    position-area: top right;
+    translate: -50% 50%;
+    background: #6c4cff;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+    height: 2em;
+    width: 2em;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 200ms;
+}
+.card:hover::before{
+    scale: 1;
+}
+.card::after{
+    content: "";
+    height: 3em;
+    width: 3em;
+    background: transparent;
+    position: absolute
+    position-anchor: --card;
+    top: anchor{top};
+    right: anchor{top};
+}
